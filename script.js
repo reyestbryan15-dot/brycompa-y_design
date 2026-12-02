@@ -90,6 +90,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const mensaje = encodeURIComponent(`Hola brycompañy, me gustó el diseño "${title}" de tu portafolio y quiero cotizar uno parecido.`);
       lightboxWhatsapp.href = `https://wa.me/${whatsappNumber}?text=${mensaje}`;
 
+      if (document.activeElement) {
+      document.activeElement.blur();
+    }
       lightbox.classList.add('open');
       lightbox.setAttribute('aria-hidden', 'false');
     });
