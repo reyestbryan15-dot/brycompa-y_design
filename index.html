@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>brycompañy | Portafolio Creativo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Encabezado con tono dorado -->
+  <header class="header">
+    <div class="container">
+      <div class="brand">bry<span>compañy</span></div>
+      <p class="subtitle">Diseño de tarjetas, invitaciones y videos personalizados para momentos especiales.</p>
+      
+      <!-- Botones de filtro -->
+      <nav class="filters" aria-label="Filtrar creaciones">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="cumpleanos">Cumpleaños</button>
+        <button class="filter-btn" data-filter="navidad">Navidad</button>
+        <button class="filter-btn" data-filter="condolencias">Condolencias</button>
+        <button class="filter-btn" data-filter="video">Videos</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Galería de creaciones -->
+  <main class="container">
+    <section class="gallery" id="gallery">
+
+
+
+      <!-- 2. Imagen Cumpleaños Alex -->
+      <article class="card" data-category="cumpleanos" data-type="image" data-src="assets/imagen_compleanos_alex.jpeg" data-title="Tarjeta para Alex" data-desc="Tarjeta digital personalizada de cumpleaños con dedicatoria especial.">
+        <div class="card-media">
+          <img src="assets/imagen_compleanos_alex.jpeg" alt="Tarjeta de Cumpleaños Alex">
+          <span class="badge">Cumpleaños</span>
+        </div>
+        <div class="card-info">
+          <h3>Tarjeta para Alex</h3>
+          <p>Diseño conmemorativo personalizado</p>
+        </div>
+      </article>
+
+      <!-- 3. Video Cumpleaños Lilia -->
+      <article class="card" data-category="cumpleanos video" data-type="video" data-src="assets/cumpleanos_lilia.mp4" data-title="Celebración Lilia" data-desc="Video recuerdo conmemorativo de cumpleaños listo para redes y mensajería.">
+        <div class="card-media">
+         <video src="assets/cumpleanos_lilia.mp4" muted playsinline preload="metadata"></video>
+          <button type="button" class="video-toggle-btn" aria-label="Reproducir o pausar video">▶</button>
+        </div>
+        <div class="card-info">
+          <h3>Celebración Lilia</h3>
+          <p>Video recuerdo de cumpleaños</p>
+        </div>
+      </article>
+
+      <!-- 4. Tarjeta Feliz Navidad -->
+      <article class="card" data-category="navidad" data-type="image" data-src="assets/feliz_navidad_2025.jpeg" data-title="Feliz Navidad" data-desc="Postal fotográfica navideña personalizada para enviar a familiares y amigos.">
+        <div class="card-media">
+          <img src="assets/feliz_navidad_2025.jpeg" alt="Tarjeta Feliz Navidad">
+          <span class="badge">Navidad</span>
+        </div>
+        <div class="card-info">
+          <h3>Feliz Navidad</h3>
+          <p>Postal fotográfica festiva</p>
+        </div>
+      </article>
+
+      <!-- 5. Imagen Cumpleaños Adriana -->
+      <article class="card" data-category="cumpleanos" data-type="image" data-src="assets/imagen_cumpleanos_adriana.jpeg" data-title="Tarjeta para Adriana" data-desc="Tarjeta de cumpleaños estilo floral con mensaje personalizado.">
+        <div class="card-media">
+          <img src="assets/imagen_cumpleanos_adriana.jpeg" alt="Tarjeta de Cumpleaños Adriana">
+          <span class="badge">Cumpleaños</span>
+        </div>
+        <div class="card-info">
+          <h3>Tarjeta para Adriana</h3>
+          <p>Dedicatoria floral personalizada</p>
+        </div>
+      </article>
+
+      <!-- 6. Video Cumpleaños Lola -->
+      <article class="card" data-category="cumpleanos video" data-type="video" data-src="assets/cumpleanos_lola.mp4" data-title="Invitación Lola" data-desc="Video invitación moderna de cumpleaños optimizada para estados y Reels.">
+        <div class="card-media">
+          <video src="assets/cumpleanos_lola.mp4" muted playsinline preload="metadata"></video>
+          <button type="button" class="video-toggle-btn" aria-label="Reproducir o pausar video">▶</button>
+          <span class="badge badge-video">▶ Video</span>
+        </div>
+        <div class="card-info">
+          <h3>Invitación Lola</h3>
+          <p>Video animado para estados</p>
+        </div>
+      </article>
+
+      <!-- 7. Tarjeta Recordatorio / Condolencias -->
+      <article class="card" data-category="condolencias" data-type="image" data-src="assets/imagen_difunto.jpeg" data-title="Recordatorio Conmemorativo" data-desc="Diseño solemne y respetuoso en memoria de un ser querido.">
+        <div class="card-media">
+          <img src="assets/imagen_difunto.jpeg" alt="Tarjeta Conmemorativa">
+          <span class="badge">Condolencias</span>
+        </div>
+        <div class="card-info">
+          <h3>Recordatorio Conmemorativo</h3>
+          <p>Diseño solemne en memoria</p>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Sección de contacto directo -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>¿Tienes un evento o fecha especial?</h2>
+      <p>Creamos tarjetas, invitaciones y videos personalizados a tu medida.</p>
+      <a class="btn-whatsapp" href="https://wa.me/573332388835?text=Hola%20brycompañy,%20quiero%20cotizar%20un%20diseño%20personalizado" target="_blank" rel="noopener">Escríbeme al WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Visor ampliado (Lightbox) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+    <div class="lightbox-content">
+      <div id="lightboxMedia"></div>
+      <p id="lightboxTitle" class="lightbox-title"></p>
+      <p id="lightboxDesc" class="lightbox-desc"></p>
+      <a id="lightboxWhatsapp" class="btn-whatsapp" href="#" target="_blank" rel="noopener">Cotizar un diseño similar por WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-brand">bry<span>compañy</span></p>
+      <div class="social-links">
+        <a href="https://wa.me/573332388835?text=Hola%20brycompañy,%20vi%20tu%20portafolio%20y%20quiero%20cotizar%20un%20diseño" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://instagram.com/tu_usuario" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com/@tu_usuario" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
