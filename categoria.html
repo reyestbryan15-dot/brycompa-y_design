@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>brycompañy | Colección</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="filter-btn" style="text-decoration:none;display:inline-block;margin-bottom:20px;">← Volver al inicio</a>
+      <h1 class="brand" id="catTitulo" style="font-size:2rem;"></h1>
+      <p class="subtitle" id="catSubtitulo"></p>
+      <p id="catComoFunciona" style="max-width:680px;margin:16px auto 0;color:#d4af37;font-size:0.95rem;"></p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="gallery" id="catGallery"></section>
+  </main>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>¿Te gustó este estilo?</h2>
+      <p>Escríbenos y creamos una pieza única hecha a tu medida.</p>
+      <a class="btn-whatsapp" id="catWhatsapp" href="https://wa.me/573332388835" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Visor ampliado (Lightbox) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+    <div class="lightbox-content">
+      <div id="lightboxMedia"></div>
+      <p id="lightboxTitle" class="lightbox-title"></p>
+      <p id="lightboxDesc" class="lightbox-desc"></p>
+      <a id="lightboxWhatsapp" class="btn-whatsapp" href="#" target="_blank" rel="noopener">Cotizar un diseño similar por WhatsApp</a>
+    </div>
+  </div>
+
+  <script src="datos.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const key = params.get("cat") || "cumpleanos";
+    const data = CATEGORIAS[key] || CATEGORIAS.cumpleanos;
+
+    document.title = `brycompañy | ${data.titulo}`;
+    document.getElementById("catTitulo").textContent = data.titulo;
+    document.getElementById("catSubtitulo").textContent = data.subtitulo;
+    document.getElementById("catComoFunciona").textContent = data.comoFunciona;
+    document.getElementById("catWhatsapp").href =
+      `https://wa.me/573332388835?text=${encodeURIComponent("Hola brycompañy, quiero cotizar un diseño de " + data.titulo)}`;
+
+    const gallery = document.getElementById("catGallery");
+    gallery.innerHTML = data.items.map(item => `
+      <article class="card" data-type="${item.tipo}" data-src="${item.src}" data-title="${item.titulo}" data-desc="${item.desc}">
+        <div class="card-media">
+          ${item.tipo === "video"
+            ? `<video src="${item.src}" muted playsinline preload="metadata"></video>
+               <button type="button" class="video-toggle-btn" aria-label="Reproducir o pausar video">▶</button>
+               <span class="badge badge-video">▶ Video</span>`
+            : `<img src="${item.src}" alt="${item.titulo}">`
+          }
+        </div>
+        <div class="card-info">
+          <h3>${item.titulo}</h3>
+          <p>${item.resumen}</p>
+        </div>
+      </article>
+    `).join("");
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
